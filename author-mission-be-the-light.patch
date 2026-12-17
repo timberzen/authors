@@ -1,0 +1,18 @@
+diff --git a/doug-r-thompson/index.html b/doug-r-thompson/index.html
+index cb43827..1a04ddf 100644
+--- a/doug-r-thompson/index.html
++++ b/doug-r-thompson/index.html
+@@ -55,6 +55,13 @@ closer than you think.</h1>
+     <section class="section" id="about" aria-labelledby="about-title">
+       <div class="shell">
+         <p class="eyebrow">THE AUTHOR</p><h2 id="about-title">About Doug R. Thompson</h2>
++        <section class="note" id="mission" aria-labelledby="mission-title">
++          <h3 id="mission-title">My mission — Be the Light</h3>
++          <p>At the heart of my writing, whether about Nichiren Buddhism, personal transformation, software, artificial intelligence, or the future of society, is a shared purpose: the advancement of human potential.</p>
++          <p>I believe that wisdom and technology can help us understand the world, expand our capabilities, and create meaningful value. Through my books, I seek to encourage people to discover their potential, transform their lives, and use what they learn to help others grow.</p>
++          <p><strong>It is not simply about finding your own light. It is about becoming someone who helps others discover theirs.</strong></p>
++          <p>Discover your potential. Transform your life. Illuminate the lives of others.</p>
++        </section>
+         <div class="content">
+           <p>
+             Doug R. Thompson is an author, technologist, and lifelong student of personal and societal transformation. His books explore a central question: how do we remain capable, purposeful, and human in a world that is changing faster than ever before?

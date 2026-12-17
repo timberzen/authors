@@ -1,30 +1,34 @@
-# The Discovery of Buddhahood — Link & Holding Pages
+# Be the Light — author website update
 
-## What this update changes
+This package updates TWO files in `timberzen/authors`:
 
-- `doug-r-thompson/index.html`: Adds a real companion-resource link to the book card in the `#books` section. Also switches the existing inline CSS to the shared `../style.css` and preserves the existing Buddhist theme.
-- `doug-r-thompson/discovery-of-buddhahood/index.html`: Creates the book holding page.
-- `doug-r-thompson/discovery-of-buddhahood/resources/index.html`: Creates the resource holding page.
+- `index.html` — updates **only the Doug R. Thompson author card** to acknowledge both strands; retains Alex Harper, the publisher homepage and Timberzen Substack link.
+- `doug-r-thompson/index.html` — presents **Be the Light** as the overarching mission, with two distinct paths: **Inner Transformation** and **Human Advancement**. Preserves book locations and the existing shared root stylesheet. Corrects the repeated `about-title` ID and malformed HTML in the existing About section.
 
-These files use the existing root-level `style.css`; do not delete or replace it.
+**No book folders or resources URLs are moved.** Existing `style.css` is unchanged. Future books can be added under existing author/book/resources layout without inserting extra strand directories. The author site identifies *The Discovery of Buddhahood* as Published and *Manifesting Buddha* as In development; no technology titles are falsely marked published.
 
-## Install through VS Code
+## Install safely through VS Code
 
-1. Open your local clone of `https://github.com/timberzen/authors.git` in VS Code.
-2. Copy the `doug-r-thompson` folder from this ZIP into the **root** of your local repository, merging folders and allowing the included `index.html` to replace the existing author page.
-3. Check the changes (`git diff` or the VS Code Source Control panel). If you have made more recent edits to the author homepage, copy just the new resource-card link into your latest version instead of overwriting it.
-4. Commit and push to `main`:
+1. Open the local repository at `C:\Users\dougt\OneDrive\Documents\GitHub\authors`.
+2. First check `git status` and, if the working tree is clean, run `git pull --ff-only origin main`.
+3. Review these files against your live local versions; the author content was built from the `main` branch retrieved on 17 December 2026. Do not overwrite newer uncommitted edits.
+4. Copy the *contents* of this ZIP into the local `authors` folder, preserving paths.
+5. Run:
 
 ```powershell
-git add doug-r-thompson/index.html doug-r-thompson/discovery-of-buddhahood/
-git commit -m "Link Discovery of Buddhahood resources and create holding pages"
+git diff --check
+git diff -- index.html doug-r-thompson/index.html
+git add index.html doug-r-thompson/index.html
+git commit -m "Introduce Be the Light book strands"
 git push origin main
 ```
 
-5. Once GitHub Pages finishes deploying, open:
-   - https://timberzen.github.io/authors/doug-r-thompson/#books
-   - https://timberzen.github.io/authors/doug-r-thompson/discovery-of-buddhahood/resources/
+## Intended URLs
 
-## Repository permissions
+- Publisher: https://timberzen.github.io/authors/
+- Author and mission: https://timberzen.github.io/authors/doug-r-thompson/
+- Inner Transformation anchor: https://timberzen.github.io/authors/doug-r-thompson/#inner-transformation
+- Human Advancement anchor: https://timberzen.github.io/authors/doug-r-thompson/#human-advancement
+- Existing Discovery of Buddhahood resource page remains: https://timberzen.github.io/authors/doug-r-thompson/discovery-of-buddhahood/resources/
 
-GitHub refused the connected application's attempt to write (`403 Resource not accessible by integration`), so this ZIP has **not** been committed or deployed for you.
+The GitHub connection in this chat currently provides read access but has previously returned 403 for direct writes; this ZIP is **not deployed**.
